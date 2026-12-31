@@ -1,0 +1,23 @@
+setup ok 30
+comparisons 2010 different 60
+30 / 30 collate -O {b} tmp{t} (0, [(0, '268d3f', 3289), (0, '065c59', 3295)])
+30 / 30 reheader -c cat {b} (0, [(0, 'f55e9e', 3235), (0, '587b8d', 3242)])
+collate/reheader different after decoding: 0 of 60
+commands that fail in samtools itself: 3 ['markdup -s -O sam {b} -', 'reference -r chr1 c.cram', 'ampliconstats r.bed {b}']
+
+Damaged files (kind, samtools, samx, output): count
+2 ('c.cram', 'error', 'error', 'different output') 
+597 ('c.cram', 'error', 'error', 'same output') 
+4 ('c.cram', 'error', 'ok', 'different output') [('3', 'cut', 'view -h bad4_c.cram', 0, 621), ('3', 'cut', 'flagstat bad4_c.cram', 0, 443), ('3', 'cut', 'view -c bad4_c.cram', 0, 2)]
+1 ('c.cram', 'error', 'ok', 'same output') [('3', 'cut', 'depth bad4_c.cram', 0, 0)]
+177 ('c.cram', 'ok', 'error', 'different output') [('0', 'flip', 'flagstat bad2_c.cram', 470, 0), ('0', 'flip', 'view -c bad2_c.cram', 3, 0), ('0', 'flip', 'depth bad2_c.cram', 9908, 0)]
+119 ('c.cram', 'ok', 'ok', 'same output') 
+794 ('s.bam', 'error', 'error', 'same output') 
+106 ('s.bam', 'ok', 'ok', 'same output') 
+79 ('s.bam.bai', 'error', 'error', 'same output') 
+1 ('s.bam.bai', 'ok', 'error', 'different output') [('1', 'zero', 'view bad8.bam chr1:100-9000', 9464, 0)]
+1 ('s.bam.bai', 'ok', 'error', 'same output') [('2', 'flip', 'view bad21.bam chr1:100-9000', 0, 0)]
+219 ('s.bam.bai', 'ok', 'ok', 'same output') 
+591 ('x.sam', 'error', 'error', 'same output') 
+12 ('x.sam', 'ok', 'error', 'different output') [('2', 'flip', 'view -h bad5_x.sam', 238873, 29821), ('2', 'flip', 'flagstat bad5_x.sam', 498, 0), ('2', 'flip', 'view -c bad5_x.sam', 5, 0)]
+297 ('x.sam', 'ok', 'ok', 'same output')

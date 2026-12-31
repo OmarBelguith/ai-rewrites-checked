@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@babel/core": "7.29.21",
+    "@babel/generator": "7.29.21",
+    "@babel/preset-typescript": "7.29.17",
+    "babel-plugin-react-compiler": "0.0.0-experimental-a1856f3-20260507",
+    "oxc-transform-react": "0.164.0"
+  }
+}

@@ -1,0 +1,21 @@
+read as, written as, result: count (json is the parsed document)
+gfm html different 18
+gfm html same 481
+gfm json same 499
+gfm latex different 20
+gfm latex same 479
+gfm rst same 499
+html html same 89
+html json same 89
+html latex same 89
+html rst different 5
+html rst same 84
+markdown html different 46
+markdown html same 453
+markdown json different 29
+markdown json same 470
+markdown latex different 47
+markdown latex same 452
+markdown rst different 29
+markdown rst same 470
+parsed documents that differ only in table column widths: 29

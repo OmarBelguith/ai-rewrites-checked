@@ -1,0 +1,63 @@
+mutated different 64
+mutated same 1436
+real different 49
+real same 957
+
+Why the real files differ
+
+22: hadolint cannot read the file, radolint can
+   docker/awesome-compose/angular/angular/Dockerfile
+   docker/awesome-compose/apache-php/app/Dockerfile
+   docker/awesome-compose/django/app/Dockerfile
+   docker/awesome-compose/fastapi/Dockerfile
+   docker/awesome-compose/flask-redis/Dockerfile
+   docker/awesome-compose/flask/app/Dockerfile
+   docker/awesome-compose/nginx-aspnet-mysql/backend/Dockerfile
+   docker/awesome-compose/react-express-mongodb/backend/Dockerfile
+   docker/awesome-compose/react-express-mongodb/frontend/Dockerfile
+   docker/awesome-compose/react-express-mysql/backend/Dockerfile
+   docker/awesome-compose/react-express-mysql/frontend/Dockerfile
+   docker/awesome-compose/react-java-mysql/backend/Dockerfile
+   docker/awesome-compose/react-java-mysql/frontend/Dockerfile
+   docker/awesome-compose/react-nginx/Dockerfile
+   docker/awesome-compose/react-rust-postgres/backend/Dockerfile
+   docker/awesome-compose/react-rust-postgres/frontend/Dockerfile
+   docker/awesome-compose/sparkjava-mysql/backend/Dockerfile
+   docker/awesome-compose/spring-postgres/backend/Dockerfile
+   docker/awesome-compose/traefik-golang/backend/Dockerfile
+   docker/awesome-compose/vuejs/vuejs/Dockerfile
+   docker/awesome-compose/wasmedge-kafka-mysql/etl/Dockerfile
+   docker/awesome-compose/wasmedge-mysql-nginx/backend/Dockerfile
+
+21: cd in a subshell is allowed (documented)
+   jessfraz/dockerfiles/bcc-tools/Dockerfile
+   jessfraz/dockerfiles/bpftrace/Dockerfile
+   jessfraz/dockerfiles/browsh/Dockerfile
+   jessfraz/dockerfiles/couchpotato/Dockerfile
+   jessfraz/dockerfiles/curl/Dockerfile
+   jessfraz/dockerfiles/fontpatcher/Dockerfile
+   jessfraz/dockerfiles/foss-heartbeat/Dockerfile
+   jessfraz/dockerfiles/gcloud/Dockerfile
+   jessfraz/dockerfiles/guetzli/Dockerfile
+   jessfraz/dockerfiles/irssi/Dockerfile
+   jessfraz/dockerfiles/linapple/Dockerfile
+   jessfraz/dockerfiles/lpass/Dockerfile
+   jessfraz/dockerfiles/masscan/Dockerfile
+   jessfraz/dockerfiles/mc/Dockerfile
+   jessfraz/dockerfiles/pdp-10/its/Dockerfile
+   jessfraz/dockerfiles/plexpy/Dockerfile
+   jessfraz/dockerfiles/tarsnap/Dockerfile
+   jessfraz/dockerfiles/telize/Dockerfile
+   jessfraz/dockerfiles/wargames/Dockerfile
+   jessfraz/dockerfiles/wireguard/install/Dockerfile
+   jessfraz/dockerfiles/znc/Dockerfile
+
+2: newer ShellCheck rule (documented)
+   jessfraz/dockerfiles/consul/Dockerfile
+   jessfraz/dockerfiles/perkeep/Dockerfile
+
+4: other
+   jessfraz/dockerfiles/gitiles/Dockerfile
+   jessfraz/dockerfiles/john/Dockerfile
+   jessfraz/dockerfiles/osquery/Dockerfile
+   vimagick/dockerfiles/alpaca/Dockerfile

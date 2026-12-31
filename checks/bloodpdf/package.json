@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "bloodpdf": "1.7.0",
+    "playwright": "1.63.0"
+  }
+}

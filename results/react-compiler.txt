@@ -1,0 +1,25 @@
+0 same 503 diff 97 err 0
+1 same 496 diff 104 err 0
+3 same 501 diff 99 err 0
+2 same 497 diff 103 err 0
+{
+  total: 403,
+  'different cache sizes': 31,
+  'same watched values, functions moved out': 290,
+  'different watched values': 10,
+  rest: 72
+}
+__cal.com/apps/web/components/dialog/CancelBookingDialog.tsx babel-only [ 'utils.viewer.bookings' ] rust-only [ 'utils' ]
+apps/web/modules/settings/admin/oauth-clients-admin-view.tsx babel-only [ 'createMutation.isPending' ] rust-only []
+nents/AppShell/AppShellResizeHandle/AppShellResizeHandle.tsx babel-only [ 'controller?.options', 'ctx.rootRef.current', 'ctx.rootRef.current' ] rust-only [ 'ctx.rootRef', 'ctx.rootRef', 'theme' ]
+calcom__cal.com/apps/web/components/setup/AdminUser.tsx babel-only [ 'formMethods.formState.errors.full_name' ] rust-only [ 'formMethods.formState.errors' ]
+apps/web/modules/apps/installation/[[...step]]/step-view.tsx babel-only [ 'appMetadata.categories[0]', 'mutation.isPending' ] rust-only []
+_cal.com/apps/web/modules/availability/availability-view.tsx babel-only [
+  'bulkUpdateDefaultAvailabilityMutation.isPending',
+  'utils.viewer.apps.getUsersDefaultConferencingApp',
+  'utils.viewer.availability'
+] rust-only [ 'utils', 'utils', 'utils' ]
+/examples/with-script-in-browser/components/CustomFooter.tsx babel-only [ 'MIME_TYPES.svg' ] rust-only [ 'MIME_TYPES' ]
+s/@docs/demos/src/demos/tiptap/TipTap.demo.customControl.tsx babel-only [ 'editor?.commands' ] rust-only []
+ix-ui__primitives/packages/react/accordion/src/accordion.tsx babel-only [ 'valueContext.value' ] rust-only []
+shadcn-ui__ui/apps/v4/components/block-viewer.tsx babel-only [] rust-only [ 'file_0' ]
